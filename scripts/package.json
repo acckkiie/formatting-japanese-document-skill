@@ -1,0 +1,23 @@
+{
+  "name": "ai-agent-formatting-document-skill",
+  "version": "1.0.0",
+  "description": "Formatter and linter for HTML/JSON/Markdown documents",
+  "private": true,
+  "scripts": {
+    "format": "bash format.sh"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.11",
+    "@textlint-ja/textlint-rule-preset-ai-writing": "^1.7.0",
+    "htmlhint": "^1.9.2",
+    "markdownlint-cli2": "^0.23.2",
+    "textlint": "^15.8.0",
+    "textlint-plugin-html": "^1.0.1",
+    "textlint-rule-max-comma": "^4.0.0",
+    "textlint-rule-no-doubled-joshi": "^5.1.1",
+    "textlint-rule-preset-ja-spacing": "^3.0.3",
+    "textlint-rule-preset-ja-technical-writing": "^12.0.2",
+    "textlint-rule-preset-japanese": "^10.0.4",
+    "textlint-rule-spellcheck-tech-word": "^5.0.0"
+  }
+}

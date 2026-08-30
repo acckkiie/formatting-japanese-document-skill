@@ -1,0 +1,42 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.3.13/schema.json",
+  // バージョン管理システム連携設定
+  "vcs": {
+    "enabled": false,       // VCS統合を無効化
+    "clientKind": "git",    // Gitを使用
+    "useIgnoreFile": false  // .gitignoreを使用しない
+  },
+  // ファイル処理設定
+  "files": {
+    // 未知のファイルタイプを無視しない（全てフォーマット対象とする）
+    "ignoreUnknown": false
+  },
+  // フォーマッター全体設定
+  "formatter": {
+    "enabled": true,          // フォーマッターを有効化
+    "formatWithErrors": false,// エラーがある場合はフォーマットしない
+    "indentStyle": "space",   // インデントにスペースを使用
+    "indentWidth": 2,         // インデント幅は2スペース
+    "lineWidth": 320,         // 1行の最大文字数（Confluence用に長めに設定）
+    "lineEnding": "lf"        // 改行コードはLF（Unix形式）
+  },
+  // HTML固有のフォーマット設定
+  "html": {
+    "formatter": {
+      "enabled": true  // HTMLフォーマッターを有効化
+    }
+  },
+  // コード支援機能設定
+  "assist": {
+    "actions": {
+      "source": {
+        // import文の自動整理を無効化
+        "organizeImports": "off"
+      }
+    }
+  },
+  // Linter設定（現在は無効化、フォーマットのみ使用）
+  "linter": {
+    "enabled": false
+  }
+}

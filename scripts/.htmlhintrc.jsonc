@@ -1,0 +1,59 @@
+{
+  // タグ名は小文字で記述する
+  "tagname-lowercase": true,
+
+  // 属性名は小文字で記述する
+  "attr-lowercase": true,
+
+  // 属性値はダブルクォートで囲む
+  "attr-value-double-quotes": true,
+
+  // DOCTYPE宣言を必須としない
+  "doctype-first": false,
+
+  // タグのペア（開始タグと終了タグ）が正しく対応しているか
+  "tag-pair": true,
+
+  // 特殊文字のエスケープを強制
+  "spec-char-escape": true,
+
+  // ID属性の重複を禁止
+  "id-unique": true,
+
+  // src属性が空でないことを確認
+  "src-not-empty": true,
+
+  // 属性の重複を禁止
+  "attr-no-duplication": true,
+
+  // title要素を必須としない（HTMLフラグメントのため）
+  "title-require": false,
+
+  // 空要素タグは自己閉じタグにする（Confluence XHTML対応）
+  // 例: <br> → <br />, <hr> → <hr />, <col> → <col />
+  "tag-self-close": true,
+
+  // head内のscriptタグを許可
+  "head-script-disabled": false,
+
+  // styleタグを許可
+  "style-disabled": false,
+
+  // スペースとタブの混在をチェック（スペース統一）
+  "space-tab-mixed-disabled": "space",
+
+  // 広告ブロッカー対策用のID/class名チェックを無効化
+  "id-class-ad-disabled": false,
+
+  // hrefの絶対パス/相対パスチェックを無効化
+  "href-abs-or-rel": false,
+
+  // 属性値の安全でない文字をチェック
+  "attr-unsafe-chars": true,
+
+  // カスタムルール: 単体のアンパサンド（&）を検出（&amp;にエスケープ必須）
+  "no-bare-ampersand": true,
+
+  // カスタムルール: Markdown太字記法（**text**）の残骸を検出（HTMLの<strong>を使用）
+  "no-markdown-bold-syntax": true
+}

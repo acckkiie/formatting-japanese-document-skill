@@ -1,9 +1,9 @@
 <!-- markdownlint-disable MD013 -->
-# Formatting Document Skill
+# Formatting Japanese Document Skill
 
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18.0.0-success.svg)](https://nodejs.org/) [![textlint](https://img.shields.io/badge/textlint-15.8.0-blue.svg)](https://textlint.github.io/) [![Biome](https://img.shields.io/badge/Biome-2.5.11-blue.svg)](https://biomejs.dev/) [![markdownlint](https://img.shields.io/badge/markdownlint--cli2-0.23.2-blue.svg)](https://github.com/DavidAnson/markdownlint-cli2)
 
-HTML / JSON / Markdown ドキュメントのフォーマットと品質チェックを行う AI エージェントスキル。
+日本語で記述された HTML / JSON / Markdown ドキュメントのフォーマットと品質チェックを行う AI エージェントスキル。
 ルールベースのリンティングと自動修正により、AI が生成した文章の特有パターンを検出し、自然な日本語の技術文書への変換を支援する。
 
 ## 特徴

@@ -1,7 +1,7 @@
 {
-  "name": "formatting-document-skill",
+  "name": "formatting-japanese-document-skill",
   "version": "1.0.0",
-  "description": "Formatter and linter for HTML/JSON/Markdown documents",
+  "description": "Formatter and linter for Japanese HTML/JSON/Markdown documents",
   "private": true,
   "scripts": {
     "format": "bash format.sh"

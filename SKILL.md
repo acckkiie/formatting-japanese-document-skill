@@ -1,5 +1,5 @@
 ---
-name: ai-agent-formatting-document-skill
+name: formatting-document-skill
 description: HTML/JSON/Markdownドキュメントをフォーマット（textlint、biome）し品質チェック（日本語技術文書ルール、スペルチェック）を実行する。『フォーマット』『format』『lint』『品質チェック』を含む依頼時に使用する。
 allowed-tools: Read,Write,Edit,Bash
 ---

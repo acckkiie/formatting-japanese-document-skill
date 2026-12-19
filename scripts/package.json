@@ -1,5 +1,5 @@
 {
-  "name": "ai-agent-formatting-document-skill",
+  "name": "formatting-document-skill",
   "version": "1.0.0",
   "description": "Formatter and linter for HTML/JSON/Markdown documents",
   "private": true,
